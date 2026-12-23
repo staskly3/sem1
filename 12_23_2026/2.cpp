@@ -20,9 +20,19 @@ void chetnost(u_int32_t a)
     if ((a&1)==0){std::cout <<"ch";}
 }
 
+void pow_bin(int n)
+{
+    std::bitset<32> b;
+    b.set(n);
+    unsigned long result = b.to_ulong();
+    std::cout << result;
+}
+
 int main()
 {
+    int n{14};
     u_int a{11};
-    chetnost(a);
     // printBitset(a);
+    // chetnost(a);
+    pow_bin(n);
 }
