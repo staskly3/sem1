@@ -15,6 +15,7 @@ int main(){
     std::bitset<8> b2{0b0000'0001};
     std::bitset<8> b3("00000001");
     b2[2] = true;
+    std::cout << b2;
     /*
     .set()устанавливает все на 1
     .set(k) - ставит 1 на k бит

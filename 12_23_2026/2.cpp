@@ -28,11 +28,26 @@ void pow_bin(int n)
     std::cout << result;
 }
 
+bool isbin(unsigned int x)
+{
+    return x > 0 && (x & (x - 1)) == 0;
+}
+
+void kbit(unsigned int x,int k)
+{
+    std::bitset<8> b(x);
+    std::cout << b<<std::endl;
+    b[k]=true;
+    std::cout <<b;
+}
+
 int main()
 {
     int n{14};
-    u_int a{11};
+    u_int a{2};
     // printBitset(a);
     // chetnost(a);
-    pow_bin(n);
+    kbit(a,3);
+    // isbin(a);
+    // pow_bin(n);
 }
