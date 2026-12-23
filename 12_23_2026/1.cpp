@@ -2,8 +2,7 @@
 #include <clocale>
 #include <iomanip>
 #include <math.h>
-
-enum class Seasons{Winter,Spring,Summer,Autumn};
+#include <bitset>
 
 
 
@@ -25,5 +24,6 @@ int main(){
     .size()
     .all() - true esli vse 1
     .none() - true esli vse 0
+    & -111 & 101 ->
     */
 }
