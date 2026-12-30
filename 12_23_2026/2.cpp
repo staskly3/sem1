@@ -41,6 +41,14 @@ void kbit(unsigned int x,int k)
     std::cout <<b;
 }
 
+// enum class permissions : uint8_t
+// {
+    // read = 1 <<0,
+    // write = 1<<1,
+    // execute,
+    // admin
+// }
+
 int main()
 {
     int n{14};
